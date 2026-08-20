@@ -1,0 +1,8 @@
+{
+  "name": "Nova Rota Agência de Cargas",
+  "description": "Uma plataforma completa para gestão de fretes, conectando transportadoras e motoristas de forma eficiente, inspirada no modelo FreteBras.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
